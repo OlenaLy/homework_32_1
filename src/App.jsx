@@ -16,7 +16,8 @@ export default function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <Router>
+      <BrowserRouter basename="/homework_32_1">
+      {/* <Router> */}
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
@@ -24,7 +25,8 @@ export default function App() {
           <Route path="/swapi" element={<Swapi />} />
           </Routes>
         <Footer />
-      </Router>
+      {/* </Router> */}
+      </BrowserRouter>
     </ThemeProvider>
     )
   }
