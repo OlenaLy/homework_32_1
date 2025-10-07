@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#root{
+  padding: 30px;
+  height: 100vh;
+  width: 390px;
+}
+.MuiButtonGroup-root{
+  margin: 0 auto;
+}
+span {
+  color: #1976d2;
+}
