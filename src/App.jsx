@@ -1,6 +1,6 @@
 import React from "react";
 import { ThemeProvider, createTheme, CssBaseline } from '@mui/material';
-import { BrowserRouter as Router, Routes, Route} from 'react-router-dom'
+import { HashRouter as Router, Routes, Route } from 'react-router-dom'
 import Header from "./Header";
 import Home from "./Home";
 import Footer from "./Footer";
@@ -16,8 +16,7 @@ export default function App() {
   return (
     <ThemeProvider theme={theme}>
       <CssBaseline />
-      <BrowserRouter basename="/homework_32_1">
-      {/* <Router> */}
+      <Router>
         <Header />
         <Routes>
           <Route path="/" element={<Home />} />
@@ -25,8 +24,7 @@ export default function App() {
           <Route path="/swapi" element={<Swapi />} />
           </Routes>
         <Footer />
-      {/* </Router> */}
-      </BrowserRouter>
+      </Router>
     </ThemeProvider>
     )
   }
